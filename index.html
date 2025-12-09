@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en-US"> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COP 30 - Conferência das Nações Unidas sobre Mudanças Climáticas</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <header>
+        <img src="img/COP30.png" alt="Logotipo da COP 30, Conferência do Clima 2025." class="logo">
+        <h1>COP 30: O Futuro Climático em Belém</h1>
+        
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#agenda">Agenda</a></li>
+                <li><a href="#palestrantes">Palestrantes</a></li>
+                <li><a href="#cadastro">Cadastros</a></li>
+                <li><a href="#recursos">Recursos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="inicio">
+            <h2>🌍 Introdução à COP 30</h2>
+            <p>A **COP 30** (30ª Conferência das Partes) é o principal encontro global das Nações Unidas para discutir e negociar soluções para a crise climática. O evento reunirá líderes, cientistas e representantes da sociedade civil de todo o mundo em **Belém, Pará, Brasil, em 2025**.</p>
+            <p>Este encontro é fundamental para revisar o progresso das metas do Acordo de Paris, especialmente no que diz respeito à limitação do aquecimento global. Por ser sediada na Amazônia, a COP 30 terá um foco especial nas soluções baseadas na natureza, na proteção da biodiversidade e na inclusão dos povos tradicionais nas decisões climáticas.</p>
+            
+            <div class="content-cards">
+                <article class="card" onclick="openModal('detalhes-amazonia')">
+                    <h3>Amazônia em Foco</h3>
+                    <p>A importância da floresta para o clima global.</p>
+                </article>
+                <article class="card" onclick="openModal('detalhes-financiamento')">
+                    <h3>Financiamento Climático</h3>
+                    <p>Discussão sobre a ajuda a países em desenvolvimento.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="agenda">
+            <h2>📅 Agenda Preliminar</h2>
+            <p>Detalhes da agenda serão carregados dinamicamente ou adicionados aqui.</p>
+        </section>
+
+        <section id="palestrantes">
+            <h2>🎙️ Palestrantes Confirmados</h2>
+            <p>Detalhes dos palestrantes serão carregados dinamicamente ou adicionados aqui.</p>
+        </section>
+
+        <section id="cadastro">
+            <h2>✍️ Cadastro e Notícias</h2>
+            <form id="registro-form">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="uf">UF (Estado):</label>
+                <select id="uf" name="uf" required>
+                    <option value="">Selecione seu Estado</option>
+                    <option value="PA">Pará</option>
+                    <option value="AM">Amazonas</option>
+                    <option value="SP">São Paulo</option>
+                    <option value="RJ">Rio de Janeiro</option>
+                    <option value="MG">Minas Gerais</option>
+                    <option value="RS">Rio Grande do Sul</option>
+                    <option value="BA">Bahia</option>
+                    <option value="DF">Distrito Federal</option>
+                    </select>
+
+                <label for="area-interesse">Área de Interesse:</label>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="a_clima" name="area[]" value="clima">
+                    <label for="a_clima">Mudança Climática</label><br>
+
+                    <input type="checkbox" id="a_bio" name="area[]" value="biodiversidade">
+                    <label for="a_bio">Biodiversidade</label><br>
+
+                    <input type="checkbox" id="a_soc" name="area[]" value="social">
+                    <label for="a_soc">Questões Sociais</label>
+                </div>
+
+                <div class="lgpd-checkbox">
+                    <input type="checkbox" id="lgpd" name="lgpd" required>
+                    <label for="lgpd">Eu concordo com os termos de uso e política de privacidade (LGPD).</label>
+                </div>
+
+                <button type="submit">Enviar Cadastro</button>
+            </form>
+        </section>
+        
+        <section id="recursos">
+            <h2>📚 Recursos Úteis e Educação Climática</h2>
+            <ul>
+                <li>
+                    <strong>Relatórios do IPCC:</strong> Acesse os principais relatórios do Painel Intergovernamental sobre Mudanças Climáticas.
+                    <a href="https://www.ipcc.ch/reports/" target="_blank">(Acessar Relatórios)</a>
+                </li>
+                <li>
+                    <strong>UNFCCC (Convenção-Quadro das Nações Unidas):</strong> Site oficial com informações sobre as conferências.
+                    <a href="https://unfccc.int/" target="_blank">(Acessar UNFCCC)</a>
+                </li>
+                <li>
+                    <strong>Educação Climática da ONU:</strong> Recursos e materiais para aprender sobre sustentabilidade.
+                    <a href="https://www.un.org/pt/climatechange/resources" target="_blank">(Acessar Materiais)</a>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+    
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 COP 30 Informativo. Todos os direitos reservados.</p>
+            <div class="useful-links">
+                <a href="#">Política de Privacidade</a> |
+                <a href="#">Termos de Uso</a> |
+                <a href="#">Contato</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="myModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeModal()">&times;</span>
+            <h3 id="modal-title">Título do Detalhe</h3>
+            <p id="modal-body">Conteúdo detalhado da sessão ou artigo.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
